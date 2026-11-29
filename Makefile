@@ -26,7 +26,7 @@ DEPCHECK_VERSION := 13.0.0
 # renovate: datasource=docker depName=plantuml/plantuml
 PLANTUML_VERSION := 1.2026.8
 # renovate: datasource=github-releases depName=zaproxy/zaproxy extractVersion=^v(?<version>.*)$$
-ZAP_VERSION := 2.17.0
+ZAP_VERSION := 2.17.1
 # KIND_NODE_IMAGE is tied to the kind release in .mise.toml; each kind
 # release ships a matching node image tag (digest from kind release notes).
 # Bump manually whenever Renovate bumps `kind` in `.mise.toml` — the value

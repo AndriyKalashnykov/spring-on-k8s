@@ -37,7 +37,7 @@ env:
   # in tandem with the Makefile `ZAP_VERSION` (same depName + currentValue, so
   # the bumps land in a single PR by default).
   # renovate: datasource=github-releases depName=zaproxy/zaproxy extractVersion=^v(?<version>.*)$
-  ZAP_VERSION: 2.17.0
+  ZAP_VERSION: 2.17.1
 
 jobs:
   changes:
