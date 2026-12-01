@@ -4,7 +4,7 @@ ARG JDK_VERSION=21
 # `FROM` line natively (Docker Hub tags for library/maven; bump when the
 # 3.9.x-eclipse-temurin-21 variant is published).
 # https://hub.docker.com/_/maven?tab=tags&page=1&name=eclipse-temurin-21
-FROM maven:3.10.2-eclipse-temurin-21@sha256:451c216d03f7cb0a0a26f61bb037fe24dcebaf6aa4e3168789911619ff9aaea0 AS build
+FROM maven:3.10.2-eclipse-temurin-21@sha256:61c60c5067000064367b5d0160e8be2f1b52c2b184237971d0503b21fe4b0af7 AS build
 
 WORKDIR /build
 COPY pom.xml .
