@@ -32,4 +32,4 @@ kubectl = "1.37.3"
 
 # Carvel — production K8s deploy path (`ytt -f ./k8s | kapp deploy ...`).
 ytt = "0.56.0"
-kapp = "0.66.2"
+kapp = "0.66.3"
